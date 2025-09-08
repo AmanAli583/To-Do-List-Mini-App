@@ -5,10 +5,14 @@ import { Injectable } from '@angular/core';
   providedIn: 'root'
 })
 export class ProductsService {
- constructor(private http:HttpClient){}
+ constructor(){ 
+  console.log("product");
+ }
  getProductList(){
-  const url="https://dummyjson.com/products";
-
-  return this.http.get(url)
+  return[
+    {name:'mobile', brand: 'samsung', price:'36782'},
+     {name:'laptop', brand: 'hp', price:'36567'},
+      {name:'washing machine', brand: 'milton', price:'45782'}
+  ]
  }
 }
